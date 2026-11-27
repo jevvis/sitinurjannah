@@ -1,0 +1,35 @@
+{
+  "banned": [
+    "salma",
+    "bhakti husada",
+    "sukamaju",
+    "harapan sehat",
+    "kesehatan cendekia",
+    "\\bners\\b",
+    "fiktif",
+    "templat perawat",
+    "example\\.com",
+    "sausan",
+    "affan",
+    "anandya",
+    "kebidanan",
+    "surakarta",
+    "hrdworking",
+    "linkedin\\.com/in"
+  ],
+  "must": [
+    "Siti Nurjannah",
+    "snurjanah211003@gmail.com",
+    "6281360019643",
+    "+62 813-6001-9643",
+    "STIKES Sehat Medan",
+    "3.80",
+    "RSUP ADAM MALIK",
+    "BANYUMAS",
+    "PUSKESMAS SUNGGAL",
+    "ILDREM",
+    "RSUD HAJI MEDAN",
+    "RS DELIA BINJAI",
+    "BTCLS"
+  ]
+}

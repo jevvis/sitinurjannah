@@ -1,0 +1,60 @@
+{
+  "namaBerkas": "Portofolio-Siti-Nurjannah",
+  "namaBaris": [
+    "Siti",
+    "Nurjannah"
+  ],
+  "gelar": "",
+  "namaLengkap": "Siti Nurjannah",
+  "tahun": "2026",
+  "email": "snurjanah211003@gmail.com",
+  "telepon": "+62 813-6001-9643",
+  "linkedin": "",
+  "kota": "Kemuning, Indragiri Hilir, Riau",
+  "angka": {
+    "ipk": "3.80",
+    "medal": "9",
+    "org": "6",
+    "toefl": "10"
+  },
+  "praktik": [
+    1,
+    4,
+    2,
+    3,
+    1,
+    0,
+    3,
+    0,
+    0
+  ],
+  "halamanPraktik": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      7,
+      8,
+      9
+    ]
+  ],
+  "organisasi": [
+    {
+      "foto": 2
+    },
+    {
+      "foto": 2
+    }
+  ],
+  "kemampuanPersonal": 6,
+  "bidangPraktik": 3
+}
