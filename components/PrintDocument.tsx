@@ -165,7 +165,7 @@ export default function PrintDocument() {
           <p style={{ position: 'absolute', top: 0, right: 0, fontSize: 8, letterSpacing: '0.3em', fontWeight: 700, color: '#bdbdbd' }}>{cfg.tahun}</p>
           <div style={{ position: 'absolute', top: '9mm', left: 0, right: 0 }}><Giant text="PORTFOLIO" id="gpf" em={222} /></div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/profile.png" alt="" style={{ position: 'absolute', left: '50%', bottom: '3mm', transform: 'translateX(-50%)', height: '112mm', width: 'auto' }} />
+          <img src="/profile.png" alt="" style={{ position: 'absolute', left: '50%', bottom: '-6.4mm', transform: 'translateX(-50%)', height: '112mm', width: 'auto' }} />
           <div style={{ position: 'absolute', left: 0, bottom: '9mm', width: '88mm' }}>
             <p style={{ fontSize: '11pt', color: '#bdbdbd' }}>{t('hero.hey')}</p>
             <p style={{ fontFamily: OSW, fontSize: '31pt', fontWeight: 700, lineHeight: 1.02, textTransform: 'uppercase', marginTop: 2 }}>{cfg.namaBaris.map((b) => <span key={b} style={{ display: 'block' }}>{b}</span>)}</p>
@@ -228,27 +228,29 @@ export default function PrintDocument() {
       <Page n={3} tone="dark">
         <div style={{ position: 'relative' }}>
           <Head tone="dark" label={t('education.label')} title={t('education.title')} />
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 104mm', gap: '12mm', marginTop: '12mm', alignItems: 'stretch' }}>
-            <div style={{ border: `0.4mm solid ${EM}`, borderRadius: '6mm', padding: '10mm' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '70mm minmax(0, 1fr) 82mm', gap: '7mm', marginTop: '12mm', alignItems: 'stretch' }}>
+            <Photo src="/galeri/edu-1-1.jpg" w="70mm" h="93.3mm" style={{ borderRadius: '6mm', alignSelf: 'center' }} />
+            <div style={{ border: `0.4mm solid ${EM}`, borderRadius: '6mm', padding: '7mm' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '8mm' }}>
                 <div>
                   <p style={{ fontFamily: OSW, fontSize: '19pt', fontWeight: 600, color: EMB }}>{dash(t('education.1.period'))}</p>
-                  <h3 style={{ fontFamily: OSW, fontSize: '36pt', fontWeight: 700, lineHeight: 1.05, textTransform: 'uppercase', marginTop: 8 }}>{t('education.1.program')}</h3>
+                  <h3 style={{ fontFamily: OSW, fontSize: '24pt', fontWeight: 700, lineHeight: 1.08, textTransform: 'uppercase', marginTop: 6 }}>{t('education.1.program')}</h3>
                   <p style={{ fontSize: '13pt', fontWeight: 700, color: '#a7f3d0', marginTop: 8 }}>{t('education.1.institution')}</p>
                 </div>
-                <div style={{ width: '40mm', height: '40mm', flex: 'none', borderRadius: '50%', background: EM, color: INK, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)' }}>
-                  <span style={{ fontFamily: OSW, fontWeight: 700, fontSize: '30pt', lineHeight: 1 }}>{gpa(1)}</span>
+                <div style={{ width: '29mm', height: '29mm', flex: 'none', borderRadius: '50%', background: EM, color: INK, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: 'rotate(-8deg)' }}>
+                  <span style={{ fontFamily: OSW, fontWeight: 700, fontSize: '21pt', lineHeight: 1 }}>{gpa(1)}</span>
                   <span style={{ fontSize: 7.4, letterSpacing: '0.14em', fontWeight: 800, marginTop: 3 }}>{t('education.gpa.label')} / 4.00</span>
                 </div>
               </div>
-              <p style={{ fontSize: '11.5pt', lineHeight: 1.6, marginTop: '9mm', color: '#e5e5e5' }}>{t('education.1.desc')}</p>
-              <Bullets text={list(4).map((h) => t(`education.1.h${h}`)).join('|')} size="11pt" color="#e5e5e5" />
+              <p style={{ fontSize: '10pt', lineHeight: 1.55, marginTop: '7mm', color: '#e5e5e5' }}>{t('education.1.desc')}</p>
+              <Bullets text={list(4).map((h) => t(`education.1.h${h}`)).filter(Boolean).join('|')} size="9.6pt" color="#e5e5e5" />
             </div>
             <div style={{ background: `linear-gradient(160deg, ${EM} 0%, ${EMD} 100%)`, borderRadius: '6mm', padding: '10mm', display: 'flex', flexDirection: 'column', justifyContent: 'center' }}>
               <p style={{ fontSize: 7.5, letterSpacing: '0.26em', fontWeight: 800, color: INK }}>{t('awards.label')}</p>
-              <Outline size="62pt" color="#fff" style={{ display: 'block', marginTop: 10 }}>BTCLS</Outline>
+              <div style={{ background: '#fff', padding: '1.6mm', borderRadius: '2mm', marginTop: 10 }}><Photo src="/galeri/cert-1.jpg" w="100%" h="48mm" fit="contain" /></div>
               <h3 style={{ fontFamily: OSW, fontSize: '19pt', fontWeight: 700, lineHeight: 1.15, textTransform: 'uppercase', marginTop: 10 }}>{t('award.1.title')}</h3>
-              <p style={{ fontSize: '10.5pt', lineHeight: 1.5, marginTop: 8, color: '#fff' }}>{t('award.1.issuer')}</p>
+              <p style={{ fontSize: '10pt', lineHeight: 1.45, marginTop: 6, color: '#fff', fontWeight: 700 }}>{t('award.1.issuer')}</p>
+              <p style={{ fontSize: '8.4pt', lineHeight: 1.45, marginTop: 4, color: '#fff' }}>{t('award.1.desc')}</p>
             </div>
           </div>
         </div>
@@ -372,7 +374,7 @@ export default function PrintDocument() {
             ))}
           </div>
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/profile.png" alt="" style={{ position: 'absolute', right: '10mm', bottom: 0, height: '112mm', width: 'auto' }} />
+          <img src="/profile.png" alt="" style={{ position: 'absolute', right: '10mm', bottom: '-6.4mm', height: '112mm', width: 'auto' }} />
         </div>
       </Page>
     </div>

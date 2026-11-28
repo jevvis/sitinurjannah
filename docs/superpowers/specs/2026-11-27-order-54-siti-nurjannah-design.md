@@ -32,3 +32,18 @@ bidang praktik, deskripsi dua kartu kegiatan (dari nama berkas foto), angka "6 l
 8. BTCLS: tidak ada berkas sertifikat, tahun, atau penyelenggara.
 9. CV tidak mencantumkan gelar, STR, atau LinkedIn.
 10. Tanggal EXIF foto RS Haji (30 Mei, 5 Jun, 16 Jun 2025) dan RS jiwa (30 Agu 2025) cocok dengan CV.
+
+## Tambahan klien (28 Nov 2026, lewat chat)
+- Foto profil diganti foto formal kiriman klien. Baris NIM di papan nama diburamkan, latar merah dipotong.
+  Tidak diproses lewat Gemini karena Chrome tidak tersambung.
+- Foto praktik baru: RSUD Haji Medan Juli — Agustus 2025 (kolase dipecah tiga), RSUD Haji Medan Oktober 2024,
+  RS Delia Binjai. Foto Oktober 2024 memperlihatkan spanduk "English Short Course" 28 Agustus — 23 Oktober 2024,
+  dipasang di periode praktik sesuai keterangan klien.
+- Foto "PKL RS Adam Malik" dipindah dari Mei 2026 ke November — Desember 2025. Mei 2026 kini tanpa foto.
+- Klien memastikan: ICU masuk Keperawatan Luka; cek kesehatan bersama dokter di Puskesmas Medan Sunggal;
+  penyuluhan sekolah saat praktik KKN Januari 2026.
+- BTCLS: sertifikat dipasang (Cendekia Indonesia Training Center, angkatan 39, 8 — 13 September 2026); kode QR diburamkan.
+- Foto bangsal RS jiwa dipasang atas permintaan klien, semua wajah dan kepala yang tampak diburamkan.
+- Foto wisuda dipasang di bagian Pendidikan.
+- STR belum terbit, tidak dicantumkan. Selempang wisuda tampak bertuliskan gelar (A.Md.Kep, sebagian tertutup);
+  belum ada konfirmasi, jadi nama tetap tanpa gelar.

@@ -87,7 +87,7 @@ const projects = [
     number: "12",
     title: { id: "Basic Trauma Cardiac Life Support (BTCLS)", en: "Basic Trauma Cardiac Life Support (BTCLS)" },
     description: { id: "Pelatihan kegawatdaruratan trauma dan jantung.", en: "Trauma and cardiac emergency training." },
-    framework: "SERTIFIKASI & PELATIHAN",
+    framework: "CENDEKIA INDONESIA TRAINING CENTER 2026",
     techStack: ["BTCLS", "Training"],
   },
 ]

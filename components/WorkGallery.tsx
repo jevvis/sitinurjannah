@@ -288,7 +288,7 @@ export default function WorkGallery() {
       prefix="work"
       sectionId="work"
       showCta
-      imageSets={[1, 4, 2, 3, 1, 0, 3, 0, 0].map((count, i) => Array.from({ length: count }, (_, m) => `/galeri/work-${i + 1}-${m + 1}.jpg`))}
+      imageSets={[0, 4, 3, 3, 2, 3, 3, 1, 1].map((count, i) => Array.from({ length: count }, (_, m) => `/galeri/work-${i + 1}-${m + 1}.jpg`))}
     />
   )
 }
